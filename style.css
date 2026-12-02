@@ -1,0 +1,151 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #74b9ff, #6c5ce7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 450px;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+    color: #4834d4;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.search-box button {
+    padding: 13px 18px;
+    border: none;
+    background: #4834d4;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background: #3525a8;
+}
+
+#message {
+    color: #d63031;
+    margin-bottom: 15px;
+    min-height: 20px;
+}
+
+.weather-card {
+    background: #f0f4ff;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+.weather-card h2 {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.weather-icon {
+    font-size: 65px;
+    margin: 10px 0;
+}
+
+#temperature {
+    font-size: 45px;
+    color: #4834d4;
+}
+
+#description {
+    color: #666;
+    margin: 10px 0 25px;
+}
+
+.weather-details {
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+}
+
+.detail {
+    background: white;
+    padding: 15px 10px;
+    border-radius: 10px;
+    flex: 1;
+}
+
+.detail h3 {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.detail p {
+    font-weight: bold;
+    color: #4834d4;
+}
+
+footer {
+    margin-top: 25px;
+    color: #888;
+    font-size: 13px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+    .container {
+        padding: 20px 15px;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    .search-box button {
+        padding: 12px;
+    }
+
+    .weather-card {
+        padding: 20px 12px;
+    }
+
+    .detail h3 {
+        font-size: 12px;
+    }
+}
+
+
+
